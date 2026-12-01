@@ -1,0 +1,60 @@
+/* A concise product path; native disclosures work without JavaScript. */
+.brand-home .hero-copy>h1{font-size:clamp(50px,5.3vw,78px)}
+.brand-home .hero-copy>.intro{max-width:465px;font-size:1.0625rem}
+.brand-home .hero .button,.brand-home .closing .button,.brand-home .quiet-link,.brand-home .main-nav{font-size:.875rem}
+.brand-home .collection-caption{max-width:900px;font-size:.875rem}
+.product-fallback-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:8px;font-size:1rem}.product-fallback-links>a{display:inline-flex;align-items:center;min-height:44px;padding-block:8px}
+.product-static-fallback{margin-top:14px;font-size:1rem}html.product-selector-ready .product-static-fallback{display:none}
+.brand-home .tile-role{font-size:.875rem}
+.brand-home .product-detail p:not(.eyebrow),.brand-home .product-detail dd,.brand-home .story-copy>p:not(.eyebrow):not(.small-note){font-size:1rem}
+.brand-home .texture-specs dd{font-size:1rem}
+.brand-home .eyebrow,.brand-home .tile-number{font-size:.75rem}
+.brand-home .small-note,.brand-home .product-detail dt,.brand-home .texture-specs dt,.brand-home .footer-links a{font-size:.875rem}
+.brand-home .direction-inner p{font-size:1rem}
+.brand-home .preview-bar,.brand-home .preview-bar>span:last-child,.brand-home .hero-visual figcaption{font-size:.75rem}
+.brand-home .customer-questions{padding-block:60px 75px}
+.brand-home .customer-questions-intro{max-width:350px;color:var(--muted);margin-top:24px;font-size:1rem;line-height:1.75}
+.brand-home .faqs summary{font-size:1rem;line-height:1.5;gap:22px}
+.brand-home .faqs summary>span{flex:none}
+.brand-home .faqs details>p{font-size:1rem;line-height:1.8;max-width:none}
+.brand-home .faqs details>p a{display:inline}
+.brand-home .closing>p:not(.eyebrow){font-size:1rem}
+.brand-home .closing-secondary{display:flex;width:fit-content;margin:12px auto 0}
+.development-summary{padding-block:32px 0}
+.development-summary details{border-block:1px solid var(--line)}
+.development-summary summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:28px;padding-block:25px;font-size:1.25rem;color:var(--ink)}
+.development-summary summary::-webkit-details-marker{display:none}
+.development-summary summary small{display:block;font-size:.875rem;color:var(--muted);margin-top:5px}
+.development-summary summary>span:last-child{font-size:1.5rem;flex:none;transition:transform .2s}
+.development-summary details[open] summary>span:last-child{transform:rotate(45deg)}
+.development-summary-content{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;padding-bottom:26px}
+.development-summary-content p{max-width:750px;font-size:1rem;color:var(--muted)}
+@media(max-width:800px){.brand-home .hero-copy>h1{font-size:clamp(39px,7.7vw,60px)}.brand-home .hero-copy>.intro{font-size:1rem}.brand-home .customer-questions{padding-block:40px 50px}.development-summary{padding-top:15px}.development-summary-content{grid-template-columns:1fr;gap:8px}.development-summary summary{font-size:1.125rem}.brand-home .customer-questions-intro{max-width:520px}.brand-home .tile-role{font-size:.875rem}}
+@media(max-width:380px){.brand-home .hero-copy>h1{font-size:38px}.brand-home .hero .actions{gap:10px 18px}.brand-home .hero .button{padding-inline:18px}.brand-home .product-tile{padding-inline:12px}.brand-home .tile-name{font-size:1rem}.brand-home .faqs summary{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.development-summary summary>span:last-child{transition:none}}
+/* Keep the decision before the artwork on phones, in the same DOM/focus order. */
+@media(max-width:800px){
+ .brand-home .header{display:grid;grid-template-columns:minmax(0,1fr) auto auto;column-gap:14px}
+ .brand-home .header .main-nav{grid-column:1/-1}
+ .brand-home .mobile-collection-link{margin:0}
+ .brand-home .menu-toggle{padding-left:0;gap:10px;font-size:.875rem;min-height:44px}
+ .brand-home .hero{grid-template-areas:"eyebrow" "headline" "intro" "actions" "visual" "note"}
+}
+@media(max-width:600px){.brand-home .header .brand>span{display:none}.brand-home .header .brand img{width:140px}}
+@media(max-width:380px){.brand-home .header{column-gap:12px}.brand-home .header .brand img{width:120px}}
+@media print{.development-summary-content{display:block}.brand-home .customer-questions{padding-block:20px}.brand-home .faqs details>p{font-size:11px}.brand-home .closing-secondary{display:none}}
+/* The form remains a normal POST when scripting is unavailable. */
+.signup-section{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:80px;border-top:1px solid var(--line);padding-block:80px 90px;scroll-margin-top:30px}
+.signup-intro h2{font-size:clamp(40px,4vw,56px);margin-bottom:25px}.signup-intro>p:not(.eyebrow){font-size:1rem;line-height:1.8;color:var(--muted);max-width:420px;margin-bottom:25px}
+.signup-form{position:relative;display:grid;gap:20px;align-content:start;min-width:0;background:#edf2eb;border:1px solid var(--line);border-radius:3px;padding:34px}
+.signup-field{display:grid;gap:8px;min-width:0}.signup-field>label{font-size:.875rem;color:var(--ink)}.signup-field>input,.signup-field>select{width:100%;min-width:0;min-height:52px;padding:12px 14px;border:1px solid #9eafa2;border-radius:2px;background:var(--paper);color:var(--ink);font:1rem/1.5 var(--sans)}
+.signup-field>input:focus-visible,.signup-field>select:focus-visible,.signup-consent>input:focus-visible{outline:3px solid #3e8174;outline-offset:3px}
+.signup-honeypot{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.signup-consent{display:grid;grid-template-columns:20px minmax(0,1fr);gap:12px;align-items:start;font-size:.875rem;line-height:1.7;color:var(--muted);cursor:pointer}.signup-consent>input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--ink)}.signup-consent a{display:inline}
+.signup-submit{justify-self:start;font-size:.875rem}.signup-submit:disabled{opacity:.65;cursor:wait}.signup-form [disabled]{cursor:wait}
+.signup-status{font-size:1rem;line-height:1.65;color:var(--ink)}.signup-status[data-state=error]{color:#833b32}.signup-status[data-state=saved]{color:#245d42}.signup-note{font-size:.875rem;line-height:1.7;color:var(--muted)}
+.privacy-content{max-width:880px;padding-block:65px 85px}.privacy-content>h1{font-size:clamp(44px,5vw,68px);margin-bottom:20px}.privacy-date{color:var(--muted);font-size:.875rem}.privacy-content>section{padding-block:32px;border-bottom:1px solid var(--line)}.privacy-content h2{font-family:var(--sans);font-size:1.5rem;line-height:1.3;letter-spacing:-.025em;margin-bottom:15px}.privacy-content section p{font-size:1rem;line-height:1.85;color:var(--muted)}.privacy-content section p+p{margin-top:16px}.privacy-content>.button{margin-top:32px;font-size:.875rem}.privacy-page .header>.quiet-link,.privacy-page .footer-links a,.privacy-page .footer-note,.privacy-page .footer>div>p{font-size:.875rem}.privacy-page .header>.quiet-link{min-height:44px;display:inline-flex;align-items:center}.privacy-content a{overflow-wrap:anywhere}
+@media(max-width:1000px){.signup-section{gap:42px}.signup-form{padding:27px}}
+@media(max-width:800px){.signup-section{grid-template-columns:minmax(0,1fr);gap:30px;padding-block:50px 65px}.signup-intro>p:not(.eyebrow){max-width:560px}.signup-form{padding:25px}.privacy-page .header{gap:14px}.privacy-content{padding-block:40px 60px}.privacy-content>section{padding-block:26px}}
+@media(max-width:380px){.signup-form{padding:20px}.signup-intro h2{font-size:37px}.signup-consent{gap:10px}.privacy-page .brand>span{display:none}}
+@media print{.signup-section{display:none}.privacy-content{padding-block:20px}.privacy-content section p{font-size:11px}.privacy-content>.button{display:none}}

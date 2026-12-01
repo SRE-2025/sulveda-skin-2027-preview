@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": "gel",
+      "name": "Clear hydrating gel",
+      "role": "01 / Proposed lead product",
+      "description": "A light, transparent, water-based gel exploring phage delivery alongside a hydration-focused base.",
+      "audience": "Oily or combination, blemish-prone skin.",
+      "phage": "Proposed primary delivery format for C. acnes phages. Exact phages and activity remain unconfirmed.",
+      "status": "Concept only; no samples, finished prototypes or product-specific testing reported."
+    },
+    {
+      "id": "cream",
+      "name": "Rich opaque cream",
+      "role": "02 / Proposed follow-on",
+      "description": "A richer emulsion concept for blemish-prone skin experiencing dryness or barrier discomfort.",
+      "audience": "People with blemish-prone skin who want a richer moisturizing texture.",
+      "phage": "Inclusion is undecided. Retained phage activity through emulsification and storage must be evaluated.",
+      "status": "Concept only; no finished-formula activity, tolerability or barrier-benefit data."
+    },
+    {
+      "id": "patch",
+      "name": "Large-area hydrocolloid patch",
+      "role": "03 / Exploratory format",
+      "description": "A larger-coverage hydrocolloid concept for clustered facial or body blemishes, with a physical barrier role.",
+      "audience": "People seeking coverage for clustered facial or body blemish areas.",
+      "phage": "Delivery is unresolved. The current direction explores physical coverage; a separate phage-delivery layer would need development. No combined-use directions are approved.",
+      "status": "Concept only; no prototype, manufacturer assessment or demonstrated phage advantage."
+    },
+    {
+      "id": "salve",
+      "name": "Separate barrier salve",
+      "role": "04 / Proposed follow-on",
+      "description": "A standalone, richer barrier-care concept for localized dry, chapped or flaking areas.",
+      "audience": "People seeking localized comfort for dry areas adjacent to a blemish-care routine.",
+      "phage": "No live-phage claim is currently recommended by the CSO. Formula compatibility has not been established.",
+      "status": "Concept only; no finished product, approved directions or product-specific benefit data."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+/* An illustrative science story, not a demonstration of Sulveda performance. */
+.science-explorer{padding-block:90px 80px}
+.science-explorer .science-heading-row{display:flex;align-items:end;justify-content:space-between;gap:36px;margin-bottom:35px}
+.science-explorer .science-heading-row h2{font-size:clamp(38px,3.9vw,58px)}
+.science-explorer .science-heading-row .eyebrow{margin-bottom:20px}
+.science-explorer .science-controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding-bottom:5px}
+.science-explorer .science-controls[hidden],.science-explorer .science-panel[hidden]{display:none!important}
+.science-explorer .science-step{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;border:1px solid #a7beb8;border-radius:100px;background:transparent;padding:10px 17px;color:var(--ink);font-size:13px;line-height:1.5;white-space:nowrap;transition:background .2s,border-color .2s,color .2s}
+.science-explorer .science-step>span{font-size:10px;letter-spacing:.04em;opacity:.75}
+.science-explorer .science-step[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.science-explorer .science-step:hover:not([aria-pressed=true]){background:var(--mint)}
+.science-explorer .science-step:focus-visible{outline:3px solid var(--teal);outline-offset:5px}
+.science-explorer .science-panel{display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:72px;margin-top:28px}
+.science-explorer.science-is-enhanced .science-panel{margin-top:0}
+.science-explorer .science-figure{position:relative;overflow:hidden;min-width:0;margin:0;background:linear-gradient(135deg,#e1eeE8,#d8eee8 55%,#c6e0d9);border-radius:3px;color:var(--ink)}
+.science-explorer .science-art-meta{display:flex;justify-content:space-between;gap:16px;padding:22px 25px 0;font-size:10px;line-height:1.6;letter-spacing:.12em;text-transform:uppercase;color:#395f60}
+.science-explorer .science-sketch{display:block;width:100%;height:auto;overflow:visible;color:var(--ink)}
+.science-explorer .science-figure figcaption{display:block;position:static;padding:0 25px 23px;font-size:12px;line-height:1.65;color:#395f60}
+.science-explorer .science-diagram-labels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 25px 12px;font-size:12px;text-align:center;color:#395f60}
+.science-explorer .science-copy .eyebrow{font-size:10px;margin-bottom:18px;letter-spacing:.13em}
+.science-explorer .science-copy h3{font:clamp(30px,2.9vw,42px)/1.17 var(--serif);letter-spacing:-.04em;margin-bottom:21px;max-width:410px}
+.science-explorer .science-copy>p:not(.eyebrow){max-width:440px;font-size:15px;line-height:1.8;color:var(--muted);margin-top:15px}
+.science-explorer .science-copy>p.science-boundary{border-top:1px solid var(--line);padding-top:19px;margin-top:24px;font-size:13px;line-height:1.75}
+.science-explorer .science-copy .quiet-link{margin-top:20px}
+.science-explorer .science-footnote{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;line-height:1.7;color:var(--muted)}
+.science-explorer .science-footnote>span:first-child{color:var(--ink)}
+.science-explorer .science-announcement{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.science-sketch .science-line{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.science-sketch .science-soft-line{fill:none;stroke:#84ada7;stroke-width:1;stroke-linecap:round}
+.science-sketch .science-accent-line{fill:none;stroke:#1d8e82;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.science-sketch .science-soft-fill{fill:#f7f2e8;fill-opacity:.55;stroke:#80aaa2;stroke-width:1.5}
+.science-sketch .science-small-fill{fill:#1d8e82;fill-opacity:.15;stroke:#1d8e82;stroke-width:1.4}
+.js-ready .science-explorer.science-is-enhanced .science-sketch .science-float{transform-box:fill-box;transform-origin:center;animation:science-drift 8s ease-in-out infinite}
+.science-sketch .science-float-late{animation-delay:-3s;animation-duration:10s}
+.js-ready .science-explorer.science-is-enhanced .science-sketch .science-orbit-ring{transform-origin:300px 200px;animation:science-orbit 45s linear infinite}
+@keyframes science-drift{50%{transform:translateY(-7px)}}
+@keyframes science-orbit{to{transform:rotate(360deg)}}
+.motion-paused .science-explorer *{animation:none!important;transition:none!important}
+@media(max-width:1100px){.science-explorer .science-panel{gap:45px}.science-explorer .science-heading-row{gap:25px}.science-explorer .science-step{padding-inline:14px;gap:7px}.science-explorer .science-heading-row h2{font-size:46px}}
+@media(max-width:800px){.science-explorer{padding-block:60px}.science-explorer .science-heading-row{align-items:start;flex-direction:column;gap:25px;margin-bottom:25px}.science-explorer .science-heading-row h2{font-size:43px}.science-explorer .science-controls{gap:8px;padding:0;width:100%}.science-explorer .science-step{flex:1;padding:10px 12px;font-size:13px}.science-explorer .science-panel{grid-template-columns:1fr;gap:30px}.science-explorer .science-figure{max-width:600px;width:100%;justify-self:center}.science-explorer .science-copy{max-width:600px}.science-explorer .science-copy h3{font-size:36px;max-width:430px}.science-explorer .science-copy>p:not(.eyebrow){font-size:15px;max-width:560px}.science-explorer .science-footnote{flex-direction:column;align-items:flex-start;gap:12px}.science-explorer .science-art-meta{padding:19px 20px 0}.science-explorer .science-figure figcaption{padding:0 20px 20px}.science-explorer .science-diagram-labels{padding-inline:20px}}
+@media(max-width:380px){.science-explorer .science-heading-row h2{font-size:38px}.science-explorer .science-step{padding:10px 8px;gap:5px;font-size:12px}.science-explorer .science-step>span{font-size:10px}.science-explorer .science-copy h3{font-size:32px}.science-explorer .science-art-meta{font-size:9px}.science-explorer .science-diagram-labels{gap:5px;font-size:11px}.science-explorer .science-figure figcaption{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.science-explorer *{animation:none!important;transition:none!important}}
+@media print{.science-explorer .science-controls{display:none!important}.science-explorer .science-panel[hidden]{display:grid!important}.science-explorer .science-panel{grid-template-columns:1fr 1fr;gap:25px;margin-top:25px;break-inside:avoid}.science-explorer .science-copy h3{font-size:25px}.science-explorer .science-copy>p:not(.eyebrow){font-size:11px}.science-explorer .science-footnote{font-size:10px}.science-sketch *{animation:none!important}}
+.science-explorer .science-copy>p:not(.eyebrow){font-size:1rem}.science-explorer .science-step{font-size:.875rem;white-space:normal}.science-explorer .science-art-meta,.science-explorer .science-copy .eyebrow{font-size:.75rem}.science-explorer .science-art-meta>span:last-child[aria-hidden=true]{display:none}.science-explorer .science-figure figcaption,.science-explorer .science-diagram-labels,.science-explorer .science-footnote{font-size:.8125rem}
+.science-explorer .science-glossary{margin-top:30px;border-top:1px solid var(--line)}
+.science-explorer .science-glossary>summary{min-height:64px;padding:18px 0;font-size:1rem;line-height:1.6;font-weight:500;color:var(--ink);cursor:pointer}
+.science-explorer .science-glossary>summary::marker{color:var(--teal)}
+.science-explorer .science-glossary dl{margin:0 0 6px}
+.science-explorer .science-glossary dl>div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;padding:16px 0;border-top:1px solid var(--line)}
+.science-explorer .science-glossary dt{margin:0;color:var(--ink);font-size:.875rem;font-weight:500;line-height:1.6;letter-spacing:0}
+.science-explorer .science-glossary dt>span{font-weight:400;color:var(--muted)}
+.science-explorer .science-glossary dd{margin:0;font-size:1rem;line-height:1.7;color:var(--muted);max-width:760px}
+@media(max-width:800px){.science-explorer .science-glossary{margin-top:25px}.science-explorer .science-glossary dl>div{grid-template-columns:minmax(0,1fr);gap:6px;padding-block:15px}}
